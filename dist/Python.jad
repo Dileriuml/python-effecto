@@ -1,0 +1,8 @@
+MIDlet-1: Python,/heada.png,Python.Python
+MIDlet-Jar-Size: 35923
+MIDlet-Jar-URL: Python.jar
+MIDlet-Name: Python-effecto 1.2
+MIDlet-Vendor: Devastator
+MIDlet-Version: 1.2
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
